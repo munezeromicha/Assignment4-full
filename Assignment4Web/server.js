@@ -13,6 +13,7 @@ app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static('public'));
 
+// Making changes to the server.js file
 // Initialize SQLite database
 const db = new sqlite3.Database('./database.db', (err) => {
     if (err) {
@@ -303,6 +304,15 @@ app.listen(PORT, '0.0.0.0', () => {
     console.log(`Server running on http://localhost:${PORT}`);
     console.log(`Access the web interface at http://localhost:${PORT}`);
     console.log(`API endpoints available at http://localhost:${PORT}/api/`);
+    console.log('Server is running on port 3000');
+    console.log('Access the web interface at http://localhost:3000');
+    console.log('API endpoints available at http://localhost:3000/api/');
+    console.log('Server is running on port 3000');
+    console.log('Access the web interface at http://localhost:3000');
+    console.log('API endpoints available at http://localhost:3000/api/');
+    console.log('Server is running on port 3000');
+    console.log('Access the web interface at http://localhost:3000');
+    console.log('API endpoints available at http://localhost:3000/api/');
 });
 
 // Graceful shutdown
